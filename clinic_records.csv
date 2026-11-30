@@ -1,0 +1,4 @@
+patient_id,name,age,emirate,fee,triage,appointment,active
+784-0000-0000001-0,Aisha Al Noor Demo,28,Dubai,150.00,NOT ASSESSED,,True
+784-0000-0000002-0,Omar Al Amal Demo,42,Abu Dhabi,175.50,NOT ASSESSED,,True
+784-0000-0000003-0,Maryam Al Sahel Demo,19,Sharjah,120.00,NOT ASSESSED,,True
