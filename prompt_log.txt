@@ -1,0 +1,18 @@
+AI ASSISTANCE RECORD
+Date: 30 November 2026
+
+LIMITATION
+The original Replit prompt history was not included in project.zip. No historical prompts, bugs, outcomes, or member contributions have been invented. This file does not yet satisfy the assignment's request for the actual main Replit prompts and their outcomes.
+
+AVAILABLE RECORD FROM THIS CODEX CHAT
+1. User requested analysis of the two reports, presentation, screenshots, and HIM2213 instructions before proposing GitHub contents.
+Outcome: materials were reviewed; source code and submission evidence gaps were identified.
+
+2. User supplied project.zip after requesting preparation and publication of the project.
+Outcome: four Python modules and one fictional CSV were inspected. The supplied code was checked for required concepts. Thirteen assistant checks passed, with the console check rerun using explicit UTF-8 after a Windows output-decoding issue in the test harness. No source changes were made.
+
+3. User requested creation of missing files, inclusion in the ZIP, and publication once ready.
+Outcome: Codex prepared an AI-assisted README draft, this assistance record, .gitignore, and a Replit console run configuration. Earlier Replit prompts and contributor ownership remain unavailable.
+
+TEAM ACTION
+Recover actual prompts from Replit history where possible, recording each main prompt and what happened. If history cannot be recovered, state that honestly and consult the instructor. Replace the AI-assisted README with a team-written version as required by the assessment.
